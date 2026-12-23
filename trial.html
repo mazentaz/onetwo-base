@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>体験レッスンのお申し込み（デモ）｜ONETWO BASE 架空の見本サイト</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Oswald:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<p class="demo-bar">これは自主制作の架空サイトです。実在のジムではなく、実際の予約はできません。</p>
+
+<header class="header">
+  <div class="inner header__inner">
+    <a class="logo" href="index.html">
+      <span class="logo__name">ONETWO BASE</span>
+      <span class="logo__sub">KICKBOXING &amp; FITNESS</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">メニュー</button>
+    <nav class="nav" id="nav" aria-label="メインメニュー">
+      <a href="index.html#about">はじめての方へ</a>
+      <a href="index.html#lesson">レッスン</a>
+      <a href="index.html#price">料金</a>
+      <a href="index.html#trial">体験の流れ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="form-wrap">
+  <div class="inner">
+    <p class="label">TRIAL FORM</p>
+    <h1 class="title">体験レッスンのお申し込み</h1>
+
+    <div class="form-card">
+      <p class="demo-warning">これはデモのフォームです。入力した内容はどこにも送信・保存されず、予約もされません。本当の名前や連絡先は入力しないでください。</p>
+
+      <!-- 送信先（action）はありません。送信ボタンはJavaScriptが動いた時だけ使えるようにして、入力内容が付いたURLで送られないようにしています -->
+      <form id="trial-form" novalidate>
+        <p class="form-summary" id="form-summary" role="alert" tabindex="-1" hidden></p>
+        <noscript><p class="demo-warning">このデモのフォームは、JavaScriptをオンにすると使えます。</p></noscript>
+        <div class="field">
+          <label for="name">お名前<span class="req">必須</span></label>
+          <input type="text" id="name" name="name" autocomplete="off" aria-required="true" placeholder="例：見本 太郎">
+          <p class="error" id="name-error">お名前を入力してください。</p>
+        </div>
+
+        <div class="field">
+          <label for="email">メールアドレス<span class="req">必須</span></label>
+          <input type="email" id="email" name="email" autocomplete="off" aria-required="true" placeholder="例：sample@example.com">
+          <p class="error" id="email-error">メールアドレスを正しく入力してください。</p>
+        </div>
+
+        <div class="field">
+          <label for="lesson">希望のレッスン<span class="req">必須</span></label>
+          <select id="lesson" name="lesson" aria-required="true">
+            <option value="">選んでください</option>
+            <option value="はじめてのキック">はじめてのキック</option>
+            <option value="フィットネスキック">フィットネスキック</option>
+          </select>
+          <p class="error" id="lesson-error">レッスンを選んでください。</p>
+        </div>
+
+        <div class="field">
+          <label for="date">希望日<span class="req">必須</span></label>
+          <input type="date" id="date" name="date" aria-describedby="date-hint" aria-required="true">
+          <p class="hint" id="date-hint">日本時間で明日以降を選べます。木曜は定休日です（祝日でも休みです）。</p>
+          <p class="error" id="date-error">希望日を選んでください。</p>
+        </div>
+
+        <fieldset class="field">
+          <legend>格闘技の経験</legend>
+          <div class="radio">
+            <label><input type="radio" name="exp" value="はじめて" checked> はじめて</label>
+            <label><input type="radio" name="exp" value="1年未満"> 1年未満</label>
+            <label><input type="radio" name="exp" value="1年以上"> 1年以上</label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="memo">気になること（任意）</label>
+          <textarea id="memo" name="memo" rows="4" placeholder="例：運動は久しぶりです"></textarea>
+        </div>
+
+        <div class="field">
+          <label class="check"><input type="checkbox" id="agree" name="agree" aria-required="true"> これはデモであり、実際の予約にならないことを理解しました<span class="req">必須</span></label>
+          <p class="error" id="agree-error">チェックを入れてください。</p>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn" type="submit" disabled>申し込む（デモ）</button>
+          <a class="back-link" href="index.html">トップへ戻る</a>
+        </div>
+      </form>
+
+      <div class="done" id="done" tabindex="-1">
+        <h2>デモの申し込みが完了しました</h2>
+        <p>これは見本のため、実際の予約はされていません。入力内容はどこにも送信されていません。</p>
+        <dl class="summary" id="summary"></dl>
+        <a class="btn" href="index.html">トップへ戻る</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="inner footer__inner">
+    <span class="logo__name">ONETWO BASE</span>
+    <p class="footer__note">自主制作の架空サイトです。料金・写真・サービス内容はサンプルです。実際の予約はできません。</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
